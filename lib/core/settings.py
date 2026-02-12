@@ -24,12 +24,19 @@ import time
 from lib.utils.file import FileUtils
 
 # Version format: <major version>.<minor version>.<revision>[.<month>]
-VERSION = "0.4.3"
+VERSION = "1.0"
 
 BANNER = f"""
-  _|. _ _  _  _  _ _|_    v{VERSION}
- (_||| _) (/_(_|| (_| )
+ ██████╗ ██████╗  ██████╗ ██╗   ██╗██████╗      ██████╗
+██╔════╝ ██╔══██╗██╔═══██╗██║   ██║██╔══██╗    ██╔════╝
+██║  ███╗██████╔╝██║   ██║██║   ██║██████╔╝    ██║     
+██║   ██║██╔══██╗██║   ██║██║   ██║██╔═══╝     ██║     
+╚██████╔╝██║  ██║╚██████╔╝╚██████╔╝██║         ╚██████╗
+ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝          ╚═════╝
+
+              Group C Scanner  v{VERSION}
 """
+
 
 COMMAND = " ".join(sys.argv)
 
